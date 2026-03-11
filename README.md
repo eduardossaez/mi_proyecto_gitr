@@ -2,3 +2,5 @@
 ## Ejercicio de ** Entornos de Desarrollo **
 ---
 Creado por *Eduardo*
+---
+- index.html: Página principal.
